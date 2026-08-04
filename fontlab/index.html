@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dandelion Boy — font lab</title>
+  <meta name="description" content="Dandelion Boy — a poem by Kolter Saurey">
+  <meta name="author" content="Kolter Saurey">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="fontlab.css">
+</head>
+<body>
+
+<select id="fontpick" onchange="document.body.className = (document.body.className.replace(/\bpf-\S+/g, '') + (this.value ? ' pf-' + this.value : '')).trim()">
+  <option value="">Poem: Cormorant Upright (shipped)</option>
+  <option value="cormorant">Poem: Cormorant</option>
+  <option value="goudy">Poem: Sorts Mill Goudy</option>
+  <option value="amiri">Poem: Amiri</option>
+  <option value="almendra">Poem: Almendra</option>
+</select>
+<select id="fontpick2" onchange="document.body.className = (document.body.className.replace(/\bff-\S+/g, '') + (this.value ? ' ff-' + this.value : '')).trim()">
+  <option value="">Frame: Cormorant Upright (shipped)</option>
+  <option value="cormorant">Frame: Cormorant</option>
+  <option value="goudy">Frame: Sorts Mill Goudy</option>
+  <option value="amiri">Frame: Amiri</option>
+  <option value="almendra">Frame: Almendra</option>
+</select>
+<label id="sizer">
+  <input type="range" min="0.7" max="1.6" step="0.05" value="1"
+    oninput="document.body.style.setProperty('--poem-scale', this.value); this.nextElementSibling.textContent = Math.round(this.value * 100) + '%'">
+  <span>100%</span>
+</label>
+<select id="fontpick3" onchange="document.body.classList.toggle('upright', this.value === 'upright')">
+  <option value="italic">Style: Italic</option>
+  <option value="upright">Style: Upright</option>
+</select>
+
+
+<header>
+  <h1>Dandelion Boy</h1>
+  <p class="byline">Kolter Saurey &middot; August 2026</p>
+</header>
+
+<main class="poem">
+
+  <section>
+    <p>
+      The spirit, she ran fast and free<br>
+      Through the brooks and brambles<br>
+      And hawthorn trees
+    </p>
+
+    <p>
+      In the forest she was adored by all<br>
+      The thorns and flowers<br>
+      And leaves that drift in the fall
+    </p>
+
+    <p class="chorus">
+      But I&rsquo;m the one who caught your eye<br>
+      The one to make you cry<br>
+      I&rsquo;m the one to bring you joy<br>
+      I&rsquo;m your dandelion boy
+    </p>
+  </section>
+
+  <section>
+    <p>
+      &ldquo;I like the yellow&rdquo;, she said<br>
+      My petals bright and fluffy<br>
+      The crown upon my head
+    </p>
+
+    <p>
+      She asked if she could take me too<br>
+      My white seeds taking flight<br>
+      And drifting out of view
+    </p>
+
+    <p class="chorus">
+      I&rsquo;m not your dandelion boy<br>
+      To blow away in the breeze<br>
+      I don&rsquo;t want you to run away<br>
+      And leave me on my knees
+    </p>
+  </section>
+
+  <section>
+    <p>
+      So instead with me she stayed behind<br>
+      My leaves were drained of color<br>
+      She said she didn&rsquo;t mind
+    </p>
+
+    <p>
+      And as spring turned to summer<br>
+      In the heat the small plants died<br>
+      I never was without her
+    </p>
+
+    <p class="chorus">
+      I was your dandelion boy<br>
+      And for you I stood tall<br>
+      You were my brightest joy<br>
+      And stood with me at my fall
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Kolter Saurey</p>
+</footer>
+
+</body>
+</html>
